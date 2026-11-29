@@ -1,31 +1,7 @@
 {
- "updated": "2026-11-28T04:49:14.399Z",
+ "updated": "2026-11-29T03:51:30.647Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206009",
-   "name": "Angamardana - Jayanagar",
-   "start": "2026-11-28 06:00:00",
-   "end": "2026-11-29 20:45:00",
-   "time": "6:00AM - 8:45PM",
-   "venue": "Isha Place - Jayanagar",
-   "area": "Jayanagar Bengaluru",
-   "fee": "4000",
-   "url": "https://online.sadhguru.org/event-register?event=22919-angamardana-english-jayanagar-28-29-nov-2026-22919",
-   "lang": "english"
-  },
-  {
-   "id": "1206626",
-   "name": "Angamardana (2 days Residential Program), Sadhguru Sannidhi Bengaluru - Nov 28 - 29, 2026",
-   "start": "2026-11-28 07:30:00",
-   "end": "2026-11-29 18:30:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "5500",
-   "url": "https://online.sadhguru.org/event-register?event=23534-angamardana-2-days-residential-program-sadhguru-sannidhi-bengaluru-nov-28-29-2026-23534",
-   "lang": "english",
-   "ssb": true
-  },
   {
    "id": "1206645",
    "name": "Shambhavi Practice Correction Session",
@@ -509,6 +485,18 @@
    "lang": "english"
   },
   {
+   "id": "1207268",
+   "name": "Inner Engineering 4 days",
+   "start": "2027-01-21 06:00:00",
+   "end": "2027-01-24 18:30:00",
+   "time": "6:00AM - 6:30PM",
+   "venue": "Isha Place Marathahalli",
+   "area": "Marathahalli Bengaluru",
+   "fee": "5000",
+   "url": "https://online.sadhguru.org/event-register?event=24026-inner-engineering-4-days-english-marathahalli-21-24-jan-2027-24026",
+   "lang": "english"
+  },
+  {
    "id": "1207204",
    "name": "Inner Engineering 7  Days",
    "start": "2027-01-27 06:00:00",
@@ -519,6 +507,18 @@
    "fee": "3500",
    "url": "https://online.sadhguru.org/event-register?event=23967-inner-engineering-7-days-kannada-malleshwaram-27jan-02feb-2027-23967",
    "lang": "kannada"
+  },
+  {
+   "id": "1207269",
+   "name": "Inner Engineering 4 days",
+   "start": "2027-01-28 06:00:00",
+   "end": "2027-01-31 18:30:00",
+   "time": "6:00AM - 6:30PM",
+   "venue": "Sadhguru Yogasthala Kanakapura Road",
+   "area": "Kanakapura Road Bengaluru",
+   "fee": "5000",
+   "url": "https://online.sadhguru.org/event-register?event=24027-inner-engineering-4-days-english-kanakapura-road-28-31-jan-2027-24027",
+   "lang": "english"
   }
  ]
 }
