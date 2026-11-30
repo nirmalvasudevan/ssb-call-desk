@@ -1,32 +1,7 @@
 {
- "updated": "2026-11-29T03:51:30.647Z",
+ "updated": "2026-11-30T04:22:15.672Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206645",
-   "name": "Shambhavi Practice Correction Session",
-   "start": "2026-11-29 07:30:00",
-   "end": "2026-11-29 09:00:00",
-   "time": "7:30AM - 9:00AM",
-   "venue": "Isha Place Malleswaram",
-   "area": "Malleshwaram Bengaluru",
-   "fee": "",
-   "url": "https://online.sadhguru.org/event-register?event=23540-shambhavi-practice-correction-session-malleshwaram-nov-29-2026-23540",
-   "lang": "english",
-   "free": true
-  },
-  {
-   "id": "1206634",
-   "name": "Surya Kriya Review, Sadhguru Sannidhi Bengaluru - Nov 29, 2026",
-   "start": "2026-11-29 07:30:00",
-   "end": "2026-11-29 10:00:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "1000",
-   "url": "https://online.sadhguru.org/event-register?event=23537-surya-kriya-review-sadhguru-sannidhi-bengaluru-nov-29-2026-23537",
-   "lang": "english",
-   "ssb": true
-  },
   {
    "id": "1206682",
    "name": "Yogasanas Beginner (2 days Residential Program), Sadhguru Sannidhi Bengaluru, Dec 5-6, 2026",
@@ -137,12 +112,12 @@
   },
   {
    "id": "1206017",
-   "name": "Bhuta Shuddhi - Marathahalli",
+   "name": "Bhuta Shuddhi",
    "start": "2026-12-13 08:00:00",
    "end": "2026-12-13 10:00:00",
    "time": "8:00AM - 10:00AM",
    "venue": "Isha Place Marathahalli",
-   "area": "Bengaluru",
+   "area": "Marathahalli Bengaluru",
    "fee": "3800",
    "url": "https://online.sadhguru.org/event-register?event=22975-bhuta-shuddhi-english-marathahalli-13-dec-2026-22975",
    "lang": "english"
@@ -262,7 +237,7 @@
    "end": "2026-12-20 19:45:00",
    "time": "7:00AM - 7:45PM",
    "venue": "Isha Place Vijayanagar",
-   "area": "Bengaluru",
+   "area": "Vijayanagar Bengaluru",
    "fee": "4000",
    "url": "https://online.sadhguru.org/event-register?event=23799-angamardana-english-vijayanagar-19-20-dec-2026-23799",
    "lang": "english"
