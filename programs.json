@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:36:10.697Z",
+ "updated": "2026-12-05T04:34:13.384Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
   {
@@ -373,6 +373,18 @@
    "url": "https://online.sadhguru.org/event-register?event=23672-bhastrika-kriya-sadhguru-sannidhi-bengaluru-dec-27-2026-23672",
    "lang": "english",
    "ssb": true
+  },
+  {
+   "id": "1207376",
+   "name": "Hatha Yoga for Children",
+   "start": "2026-12-28 07:00:00",
+   "end": "2027-01-01 09:00:00",
+   "time": "7:00AM - 9:00AM",
+   "venue": "Isha Place Marathahalli",
+   "area": "Marathahalli Bengaluru",
+   "fee": "3000",
+   "url": "https://online.sadhguru.org/event-register?event=24100-hatha-yoga-for-children-marathahalli-english-28-dec-2026-1-jan-2027-24100",
+   "lang": "english"
   },
   {
    "id": "1207252",
