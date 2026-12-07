@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-06T04:07:19.562Z",
+ "updated": "2026-12-07T04:23:16.049Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206773",
-   "name": "Shanmukhi Mudra",
-   "start": "2026-12-06 18:30:00",
-   "end": "2026-12-06 21:00:00",
-   "time": "6:30PM - 9:00PM",
-   "venue": "Isha Place - Jayanagar",
-   "area": "Jayanagar Bengaluru",
-   "fee": "1200",
-   "url": "https://online.sadhguru.org/event-register?event=23637-shanmukhi-mudra-english-jayanagar-6-dec-2026-23637",
-   "lang": "english"
-  },
   {
    "id": "1206016",
    "name": "Yogasanas - Marathahalli",
@@ -324,6 +312,7 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23657-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-dec-24-27-2026-23657",
    "lang": "english",
+   "closed": true,
    "ssb": true
   },
   {
@@ -360,42 +349,6 @@
    "area": "Marathahalli Bengaluru",
    "fee": "3000",
    "url": "https://online.sadhguru.org/event-register?event=24100-hatha-yoga-for-children-marathahalli-english-28-dec-2026-1-jan-2027-24100",
-   "lang": "english"
-  },
-  {
-   "id": "1207252",
-   "name": "Bhuta Shuddhi",
-   "start": "2027-01-03 15:00:00",
-   "end": "2027-01-03 17:00:00",
-   "time": "3:00PM - 5:00PM",
-   "venue": "Gujarat Bhavan",
-   "area": "Belagavi Belagavi",
-   "fee": "3800",
-   "url": "https://online.sadhguru.org/event-register?event=24001-bhuta-shuddhi-english-belagavi-3-jan-2027-24001",
-   "lang": "english"
-  },
-  {
-   "id": "1207253",
-   "name": "Angamardana",
-   "start": "2027-01-03 18:30:00",
-   "end": "2027-01-07 20:45:00",
-   "time": "6:30PM - 8:45PM",
-   "venue": "Gujarat Bhavan",
-   "area": "Belagavi Belagavi",
-   "fee": "3600",
-   "url": "https://online.sadhguru.org/event-register?event=24008-angamardana-english-belagavi-3-7-jan-2027-24008",
-   "lang": "english"
-  },
-  {
-   "id": "1207254",
-   "name": "Surya Kriya",
-   "start": "2027-01-04 06:30:00",
-   "end": "2027-01-07 08:30:00",
-   "time": "6:30AM - 8:30AM",
-   "venue": "Gujarat Bhavan",
-   "area": "Belagavi Belagavi",
-   "fee": "2400",
-   "url": "https://online.sadhguru.org/event-register?event=23997-surya-kriya-english-belagavi-4-7-jan-2027-23997",
    "lang": "english"
   },
   {
