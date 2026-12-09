@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:22:45.538Z",
+ "updated": "2026-12-09T07:46:41.763Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
   {
@@ -338,6 +338,54 @@
    "fee": "3000",
    "url": "https://online.sadhguru.org/event-register?event=24100-hatha-yoga-for-children-marathahalli-english-28-dec-2026-1-jan-2027-24100",
    "lang": "english"
+  },
+  {
+   "id": "1207446",
+   "name": "Bhuta Shuddhi, Sadhguru Sannidhi Bengaluru - Jan 1, 2027",
+   "start": "2027-01-01 07:30:00",
+   "end": "2027-01-01 09:00:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "1500",
+   "url": "https://online.sadhguru.org/event-register?event=24179-bhuta-shuddhi-sadhguru-sannidhi-bengaluru-jan-1-2027-24179",
+   "lang": "english",
+   "ssb": true
+  },
+  {
+   "id": "1207447",
+   "name": "Jala Neti, Sadhguru Sannidhi Bengaluru - Jan 1, 2027",
+   "start": "2027-01-01 09:30:00",
+   "end": "2027-01-01 10:30:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "1500",
+   "url": "https://online.sadhguru.org/event-register?event=24180-jala-neti-sadhguru-sannidhi-bengaluru-jan-1-2027-24180",
+   "lang": "english",
+   "ssb": true
+  },
+  {
+   "id": "1207445",
+   "name": "Yogasanas Beginner (2 days Residential Program), Sadhguru Sannidhi Bengaluru, Jan 2 - 3, 2027",
+   "start": "2027-01-02 07:30:00",
+   "end": "2027-01-03 18:30:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "5500",
+   "url": "https://online.sadhguru.org/event-register?event=24177-yogasanas-beginner-2-days-residential-program-sadhguru-sannidhi-bengaluru-jan-2-3-2027-24177",
+   "lang": "english",
+   "ssb": true
+  },
+  {
+   "id": "1207448",
+   "name": "Angamardana (2 days Residential Program), Sadhguru Sannidhi Bengaluru - Jan 2 - 3, 2027",
+   "start": "2027-01-02 07:30:00",
+   "end": "2027-01-03 18:30:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "5500",
+   "url": "https://online.sadhguru.org/event-register?event=24178-angamardana-2-days-residential-program-sadhguru-sannidhi-bengaluru-jan-2-3-2027-24178",
+   "lang": "english",
+   "ssb": true
   },
   {
    "id": "1206779",
