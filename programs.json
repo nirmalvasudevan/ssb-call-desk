@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:10:52.701Z",
+ "updated": "2026-12-12T12:23:15.071Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
   {
@@ -376,6 +376,30 @@
    "ssb": true
   },
   {
+   "id": "1207493",
+   "name": "Angamardana",
+   "start": "2027-01-06 18:30:00",
+   "end": "2027-01-10 20:45:00",
+   "time": "6:30PM - 8:45PM",
+   "venue": "Gujarat Bhavan",
+   "area": "Gujarat Bhavan Belagavi",
+   "fee": "3600",
+   "url": "https://online.sadhguru.org/event-register?event=24201-angamardana-english-belagavi-6-10-jan-2027-24201",
+   "lang": "english"
+  },
+  {
+   "id": "1207489",
+   "name": "Surya Kriya",
+   "start": "2027-01-07 06:30:00",
+   "end": "2027-01-10 08:30:00",
+   "time": "6:30AM - 8:30AM",
+   "venue": "Gujarat Bhavan",
+   "area": "Gujarat Bhavan Belagavi",
+   "fee": "2400",
+   "url": "https://online.sadhguru.org/event-register?event=24202-surya-kriya-english-belagavi-7-10-jan-2027-24202",
+   "lang": "english"
+  },
+  {
    "id": "1206779",
    "name": "Guru Pooja",
    "start": "2027-01-08 08:00:00",
@@ -401,7 +425,7 @@
   },
   {
    "id": "1207004",
-   "name": "Guru Pooja - Kalaburagi",
+   "name": "Guru Pooja",
    "start": "2027-01-08 08:00:00",
    "end": "2027-01-10 19:00:00",
    "time": "8:00AM - 7:00PM",
@@ -409,6 +433,18 @@
    "area": "Kalaburagi",
    "fee": "2500",
    "url": "https://online.sadhguru.org/event-register?event=23803-guru-pooja-english-kalaburagi-8-10-jan-2027-23803",
+   "lang": "english"
+  },
+  {
+   "id": "1207490",
+   "name": "Bhuta Shuddhi",
+   "start": "2027-01-10 15:00:00",
+   "end": "2027-01-10 17:00:00",
+   "time": "3:00PM - 5:00PM",
+   "venue": "Gujarat Bhavan",
+   "area": "Gujarat Bhavan Belagavi",
+   "fee": "3800",
+   "url": "https://online.sadhguru.org/event-register?event=24199-bhuta-shuddhi-english-belagavi-10-jan-2027-24199",
    "lang": "english"
   },
   {
@@ -421,6 +457,18 @@
    "area": "Marathahalli Bengaluru",
    "fee": "5000",
    "url": "https://online.sadhguru.org/event-register?event=24026-inner-engineering-4-days-english-marathahalli-21-24-jan-2027-24026",
+   "lang": "english"
+  },
+  {
+   "id": "1207491",
+   "name": "Inner Engineering 4 days",
+   "start": "2027-01-21 06:00:00",
+   "end": "2027-01-24 18:30:00",
+   "time": "6:00AM - 6:30PM",
+   "venue": "Floretz Acadamy Montessori School",
+   "area": "Sarjapur Road Bengaluru",
+   "fee": "5000",
+   "url": "https://online.sadhguru.org/event-register?event=24175-inner-engineering-4-days-english-sarjapur-road-21-24-jan-2027-24175",
    "lang": "english"
   },
   {
