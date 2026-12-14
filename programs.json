@@ -1,55 +1,7 @@
 {
- "updated": "2026-12-13T10:07:10.390Z",
+ "updated": "2026-12-14T10:53:27.777Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206721",
-   "name": "Bhuta Shuddhi, Sadhguru Sannidhi Bengaluru - Dec 13, 2026",
-   "start": "2026-12-13 07:30:00",
-   "end": "2026-12-13 09:00:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "1500",
-   "url": "https://online.sadhguru.org/event-register?event=23622-bhuta-shuddhi-sadhguru-sannidhi-bengaluru-dec-13-2026-23622",
-   "lang": "english",
-   "ssb": true
-  },
-  {
-   "id": "1206017",
-   "name": "Bhuta Shuddhi",
-   "start": "2026-12-13 08:00:00",
-   "end": "2026-12-13 10:00:00",
-   "time": "8:00AM - 10:00AM",
-   "venue": "Isha Place Marathahalli",
-   "area": "Marathahalli Bengaluru",
-   "fee": "3800",
-   "url": "https://online.sadhguru.org/event-register?event=22975-bhuta-shuddhi-english-marathahalli-13-dec-2026-22975",
-   "lang": "english"
-  },
-  {
-   "id": "1206723",
-   "name": "Jala Neti, Sadhguru Sannidhi Bengaluru - Dec 13, 2026",
-   "start": "2026-12-13 09:30:00",
-   "end": "2026-12-13 10:30:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "1500",
-   "url": "https://online.sadhguru.org/event-register?event=23624-jala-neti-sadhguru-sannidhi-bengaluru-dec-13-2026-23624",
-   "lang": "english",
-   "ssb": true
-  },
-  {
-   "id": "1206916",
-   "name": "Jala Nethi",
-   "start": "2026-12-13 11:00:00",
-   "end": "2026-12-13 12:00:00",
-   "time": "11:00AM - 12:00PM",
-   "venue": "Sadhguru Yogasthala Kanakapura Road",
-   "area": "Kanakapura Road Bengaluru",
-   "fee": "2200",
-   "url": "https://online.sadhguru.org/event-register?event=23742-jala-nethi-english-kanakapura-road-13-dec-2026-23742",
-   "lang": "english"
-  },
   {
    "id": "1206917",
    "name": "Yogasanas",
@@ -265,6 +217,7 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23673-surya-kriya-surya-shakti-2-days-residential-program-sadhguru-sannidhi-bengaluru-dec-26-27-2026-23673",
    "lang": "english",
+   "closed": true,
    "ssb": true
   },
   {
@@ -338,6 +291,30 @@
    "url": "https://online.sadhguru.org/event-register?event=24178-angamardana-2-days-residential-program-sadhguru-sannidhi-bengaluru-jan-2-3-2027-24178",
    "lang": "english",
    "ssb": true
+  },
+  {
+   "id": "1207541",
+   "name": "Jala Neti",
+   "start": "2027-01-03 11:00:00",
+   "end": "2027-01-03 12:00:00",
+   "time": "11:00AM - 12:00PM",
+   "venue": "L&T South City, Old Club House, Party Hall",
+   "area": "Bannerghatta Road Bengaluru",
+   "fee": "2200",
+   "url": "https://online.sadhguru.org/event-register?event=24216-jala-neti-english-bannerghatta-road-3-jan-2027-24216",
+   "lang": "english"
+  },
+  {
+   "id": "1207537",
+   "name": "Bhuta Shuddhi",
+   "start": "2027-01-03 18:00:00",
+   "end": "2027-01-03 20:00:00",
+   "time": "6:00PM - 8:00PM",
+   "venue": "Isha Place - Jayanagar",
+   "area": "Jayanagar Bengaluru",
+   "fee": "3800",
+   "url": "https://online.sadhguru.org/event-register?event=24217-bhuta-shuddhi-english-jayanagar-3-jan-2027-24217",
+   "lang": "english"
   },
   {
    "id": "1207493",
@@ -436,6 +413,30 @@
    "lang": "english"
   },
   {
+   "id": "1207532",
+   "name": "Angamardana",
+   "start": "2027-01-23 07:00:00",
+   "end": "2027-01-24 19:45:00",
+   "time": "7:00AM - 7:45PM",
+   "venue": "Sadhguru Yogasthala Kanakapura Road",
+   "area": "Kanakapura Road Bengaluru",
+   "fee": "4000",
+   "url": "https://online.sadhguru.org/event-register?event=24222-angamardana-english-kanakapura-road-23-24-jan-2027-24222",
+   "lang": "english"
+  },
+  {
+   "id": "1207533",
+   "name": "Yogasanas",
+   "start": "2027-01-25 18:00:00",
+   "end": "2027-01-29 21:00:00",
+   "time": "6:00PM - 9:00PM",
+   "venue": "Isha Place Marathahalli",
+   "area": "Marathahalli Bengaluru",
+   "fee": "4000",
+   "url": "https://online.sadhguru.org/event-register?event=24220-yogasanas-english-marathahalli-25-29-jan-2027-24220",
+   "lang": "english"
+  },
+  {
    "id": "1207204",
    "name": "Inner Engineering 7  Days",
    "start": "2027-01-27 06:00:00",
@@ -448,6 +449,18 @@
    "lang": "kannada"
   },
   {
+   "id": "1207534",
+   "name": "Angamardana",
+   "start": "2027-01-27 18:30:00",
+   "end": "2027-01-31 20:45:00",
+   "time": "6:30PM - 8:45PM",
+   "venue": "Isha Place - Jayanagar",
+   "area": "Jayanagar Bengaluru",
+   "fee": "4000",
+   "url": "https://online.sadhguru.org/event-register?event=24219-angamardana-english-jayanagar-27-31-jan-2027-24219",
+   "lang": "english"
+  },
+  {
    "id": "1207269",
    "name": "Inner Engineering 4 days",
    "start": "2027-01-28 06:00:00",
@@ -457,6 +470,42 @@
    "area": "Kanakapura Road Bengaluru",
    "fee": "5000",
    "url": "https://online.sadhguru.org/event-register?event=24027-inner-engineering-4-days-english-kanakapura-road-28-31-jan-2027-24027",
+   "lang": "english"
+  },
+  {
+   "id": "1207535",
+   "name": "Surya Kriya",
+   "start": "2027-01-28 06:30:00",
+   "end": "2027-01-31 08:30:00",
+   "time": "6:30AM - 8:30AM",
+   "venue": "Isha Place - Jayanagar",
+   "area": "Jayanagar Bengaluru",
+   "fee": "3300",
+   "url": "https://online.sadhguru.org/event-register?event=24218-surya-kriya-english-jayanagar-28-31-jan-2027-24218",
+   "lang": "english"
+  },
+  {
+   "id": "1207536",
+   "name": "Surya Kriya Weekend",
+   "start": "2027-01-30 07:00:00",
+   "end": "2027-01-31 19:30:00",
+   "time": "7:00AM - 7:30PM",
+   "venue": "Isha Place Marathahalli",
+   "area": "Marathahalli Bengaluru",
+   "fee": "3300",
+   "url": "https://online.sadhguru.org/event-register?event=24221-surya-kriya-weekend-english-marathahalli-30-31-jan-2027-24221",
+   "lang": "english"
+  },
+  {
+   "id": "1207540",
+   "name": "Guru Pooja",
+   "start": "2027-02-12 08:00:00",
+   "end": "2027-02-14 19:00:00",
+   "time": "8:00AM - 7:00PM",
+   "venue": "Sadhguru Yogasthala Kanakapura Road",
+   "area": "Kanakapura Road Bengaluru",
+   "fee": "4000",
+   "url": "https://online.sadhguru.org/event-register?event=24227-guru-pooja-english-kanakapura-road-12-14-feb-2027-24227",
    "lang": "english"
   }
  ]
