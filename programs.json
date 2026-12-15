@@ -1,31 +1,7 @@
 {
- "updated": "2026-12-14T10:53:27.777Z",
+ "updated": "2026-12-15T16:54:24.393Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206917",
-   "name": "Yogasanas",
-   "start": "2026-12-14 06:00:00",
-   "end": "2026-12-18 09:00:00",
-   "time": "6:00AM - 9:00AM",
-   "venue": "HSR Studio",
-   "area": "HSR Layout Bengaluru",
-   "fee": "4000",
-   "url": "https://online.sadhguru.org/event-register?event=23744-yogasanas-english-hsr-layout-14-18-dec-2026-23744",
-   "lang": "english"
-  },
-  {
-   "id": "1205960",
-   "name": "Angamardana",
-   "start": "2026-12-14 06:30:00",
-   "end": "2026-12-18 08:45:00",
-   "time": "6:30AM - 8:45AM",
-   "venue": "Isha Place Marathahalli",
-   "area": "Marathahalli Bengaluru",
-   "fee": "4000",
-   "url": "https://online.sadhguru.org/event-register?event=22897-angamardana-english-marathahalli-14-18-dec-2026-22897",
-   "lang": "english"
-  },
   {
    "id": "1206697",
    "name": "Inner Engineering 7 days - Chikkaballapura",
@@ -184,12 +160,12 @@
   },
   {
    "id": "1206684",
-   "name": "Inner Engineering 4 days - Malleshwaram",
+   "name": "Inner Engineering 4 days",
    "start": "2026-12-24 06:00:00",
    "end": "2026-12-27 18:30:00",
    "time": "6:00AM - 6:30PM",
    "venue": "Isha Place Malleswaram",
-   "area": "Bengaluru",
+   "area": "Malleshwaram Bengaluru",
    "fee": "5000",
    "url": "https://online.sadhguru.org/event-register?event=23543-inner-engineering-4-days-english-malleshwaram-24-27-dec-2026-23543",
    "lang": "english"
@@ -386,6 +362,18 @@
    "area": "Gujarat Bhavan Belagavi",
    "fee": "3800",
    "url": "https://online.sadhguru.org/event-register?event=24199-bhuta-shuddhi-english-belagavi-10-jan-2027-24199",
+   "lang": "english"
+  },
+  {
+   "id": "1207214",
+   "name": "Inner Engineering 4 days",
+   "start": "2027-01-21 06:00:00",
+   "end": "2027-01-24 18:30:00",
+   "time": "6:00AM - 6:30PM",
+   "venue": "Isha Place Vijayanagar",
+   "area": "Vijayanagar Bengaluru",
+   "fee": "5000",
+   "url": "https://online.sadhguru.org/event-register?event=23963-inner-engineering-4-days-english-vijayanagar-21-24-jan-2027-23963",
    "lang": "english"
   },
   {
