@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:54:24.393Z",
+ "updated": "2026-12-16T10:14:33.852Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
   {
@@ -24,7 +24,8 @@
    "area": "Jayanagar Bengaluru",
    "fee": "5000",
    "url": "https://online.sadhguru.org/event-register?event=23678-inner-engineering-4-days-english-jayanagar-17-20-dec-2026-23678",
-   "lang": "english"
+   "lang": "english",
+   "closed": true
   },
   {
    "id": "1206018",
@@ -193,7 +194,6 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23673-surya-kriya-surya-shakti-2-days-residential-program-sadhguru-sannidhi-bengaluru-dec-26-27-2026-23673",
    "lang": "english",
-   "closed": true,
    "ssb": true
   },
   {
@@ -401,6 +401,18 @@
    "lang": "english"
   },
   {
+   "id": "1207591",
+   "name": "Bhava Spandana, Ladies (English) Sadhguru Sannidhi Bengaluru Jan 21 - 24, 2027",
+   "start": "2027-01-21 14:00:00",
+   "end": "2027-01-24 18:00:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "5000",
+   "url": "https://online.sadhguru.org/event-register?event=24299-bhava-spandana-ladies-english-sadhguru-sannidhi-bengaluru-jan-21-24-2027-24299",
+   "lang": "english",
+   "ssb": true
+  },
+  {
    "id": "1207532",
    "name": "Angamardana",
    "start": "2027-01-23 07:00:00",
@@ -471,6 +483,18 @@
    "fee": "3300",
    "url": "https://online.sadhguru.org/event-register?event=24218-surya-kriya-english-jayanagar-28-31-jan-2027-24218",
    "lang": "english"
+  },
+  {
+   "id": "1207592",
+   "name": "Shoonya Intensive Program (English), Sadhguru Sannidhi Bengaluru, Jan 28 - 31, 2027",
+   "start": "2027-01-28 10:00:00",
+   "end": "2027-01-31 18:00:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "5500",
+   "url": "https://online.sadhguru.org/event-register?event=24300-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-jan-28-31-2027-24300",
+   "lang": "english",
+   "ssb": true
   },
   {
    "id": "1207536",
