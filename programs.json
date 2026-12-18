@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-17T03:23:13.078Z",
+ "updated": "2026-12-18T02:32:40.179Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206793",
-   "name": "Inner Engineering 4 Days",
-   "start": "2026-12-17 18:00:00",
-   "end": "2026-12-20 18:30:00",
-   "time": "6:00PM - 6:30PM",
-   "venue": "Isha Place - Jayanagar",
-   "area": "Jayanagar Bengaluru",
-   "fee": "5000",
-   "url": "https://online.sadhguru.org/event-register?event=23678-inner-engineering-4-days-english-jayanagar-17-20-dec-2026-23678",
-   "lang": "english"
-  },
   {
    "id": "1206018",
    "name": "Surya Kriya Weekend - Marathahalli",
@@ -168,7 +156,6 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23657-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-dec-24-27-2026-23657",
    "lang": "english",
-   "closed": true,
    "ssb": true
   },
   {
@@ -313,7 +300,8 @@
    "area": "Marathahalli Bengaluru",
    "fee": "4000",
    "url": "https://online.sadhguru.org/event-register?event=23629-guru-pooja-english-marathahalli-8-10-jan-2027-23629",
-   "lang": "english"
+   "lang": "english",
+   "closed": true
   },
   {
    "id": "1206952",
@@ -337,6 +325,18 @@
    "area": "Kalaburagi",
    "fee": "2500",
    "url": "https://online.sadhguru.org/event-register?event=23803-guru-pooja-english-kalaburagi-8-10-jan-2027-23803",
+   "lang": "english"
+  },
+  {
+   "id": "1207615",
+   "name": "Yogasanas Sadhana",
+   "start": "2027-01-09 14:30:00",
+   "end": "2027-01-09 18:15:00",
+   "time": "2:30PM - 6:15PM",
+   "venue": "Gujarat Bhavan",
+   "area": "Gujarat Bhavan Belagavi",
+   "fee": "750",
+   "url": "https://online.sadhguru.org/event-register?event=24263-yogasanas-sadhana-english-belagavi-9-jan-2027-24263",
    "lang": "english"
   },
   {
