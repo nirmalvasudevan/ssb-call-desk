@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:32:40.179Z",
+ "updated": "2026-12-19T02:24:55.898Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
   {
@@ -156,6 +156,7 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23657-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-dec-24-27-2026-23657",
    "lang": "english",
+   "closed": true,
    "ssb": true
   },
   {
