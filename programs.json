@@ -1,79 +1,7 @@
 {
- "updated": "2026-12-19T02:24:55.898Z",
+ "updated": "2026-12-20T02:03:28.814Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206018",
-   "name": "Surya Kriya Weekend - Marathahalli",
-   "start": "2026-12-19 07:00:00",
-   "end": "2026-12-20 19:30:00",
-   "time": "7:00AM - 7:30PM",
-   "venue": "Isha Place Marathahalli",
-   "area": "Bengaluru",
-   "fee": "3300",
-   "url": "https://online.sadhguru.org/event-register?event=22973-surya-kriya-weekend-english-marathahalli-19-20-dec-2026-22973",
-   "lang": "english"
-  },
-  {
-   "id": "1206763",
-   "name": "Surya Kriya Weekend",
-   "start": "2026-12-19 07:00:00",
-   "end": "2026-12-20 19:30:00",
-   "time": "7:00AM - 7:30PM",
-   "venue": "Isha Place Malleswaram",
-   "area": "Malleshwaram Bengaluru",
-   "fee": "3300",
-   "url": "https://online.sadhguru.org/event-register?event=23639-surya-kriya-weekend-english-malleshwaram-19-20-dec-2026-23639",
-   "lang": "english"
-  },
-  {
-   "id": "1206919",
-   "name": "Angamardana",
-   "start": "2026-12-19 07:00:00",
-   "end": "2026-12-20 19:45:00",
-   "time": "7:00AM - 7:45PM",
-   "venue": "HSR Studio",
-   "area": "HSR Layout Bengaluru",
-   "fee": "4000",
-   "url": "https://online.sadhguru.org/event-register?event=23745-angamardana-english-hsr-layout-19-20-dec-2026-23745",
-   "lang": "english"
-  },
-  {
-   "id": "1207000",
-   "name": "Angamardana - Vijayanagar",
-   "start": "2026-12-19 07:00:00",
-   "end": "2026-12-20 19:45:00",
-   "time": "7:00AM - 7:45PM",
-   "venue": "Isha Place Vijayanagar",
-   "area": "Vijayanagar Bengaluru",
-   "fee": "4000",
-   "url": "https://online.sadhguru.org/event-register?event=23799-angamardana-english-vijayanagar-19-20-dec-2026-23799",
-   "lang": "english"
-  },
-  {
-   "id": "1206767",
-   "name": "Yogasanas Advanced, Sadhguru Sannidhi Bengaluru - Dec 19, 2026",
-   "start": "2026-12-19 07:30:00",
-   "end": "2026-12-19 18:30:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "1500",
-   "url": "https://online.sadhguru.org/event-register?event=23667-yogasanas-advanced-sadhguru-sannidhi-bengaluru-dec-19-2026-23667",
-   "lang": "english",
-   "ssb": true
-  },
-  {
-   "id": "1206920",
-   "name": "Bhuta Shuddhi",
-   "start": "2026-12-19 11:00:00",
-   "end": "2026-12-19 13:00:00",
-   "time": "11:00AM - 1:00PM",
-   "venue": "HSR Studio",
-   "area": "HSR Layout Bengaluru",
-   "fee": "3800",
-   "url": "https://online.sadhguru.org/event-register?event=23746-bhuta-shuddhi-english-hsr-layout-19-dec-2026-23746",
-   "lang": "english"
-  },
   {
    "id": "1206768",
    "name": "Eye Care, Sadhguru Sannidhi Bengaluru - Dec 20, 2026",
@@ -156,7 +84,6 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23657-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-dec-24-27-2026-23657",
    "lang": "english",
-   "closed": true,
    "ssb": true
   },
   {
@@ -401,6 +328,18 @@
    "ssb": true
   },
   {
+   "id": "1207733",
+   "name": "Angamardana - Malleshwaram",
+   "start": "2027-01-23 06:30:00",
+   "end": "2027-01-24 21:15:00",
+   "time": "6:30AM - 9:15PM",
+   "venue": "Isha Place Malleswaram",
+   "area": "Bengaluru",
+   "fee": "4000",
+   "url": "https://online.sadhguru.org/event-register?event=24353-angamardana-english-malleshwaram-23-24-jan-2027-24353",
+   "lang": "english"
+  },
+  {
    "id": "1207532",
    "name": "Angamardana",
    "start": "2027-01-23 07:00:00",
@@ -410,6 +349,30 @@
    "area": "Kanakapura Road Bengaluru",
    "fee": "4000",
    "url": "https://online.sadhguru.org/event-register?event=24222-angamardana-english-kanakapura-road-23-24-jan-2027-24222",
+   "lang": "english"
+  },
+  {
+   "id": "1207731",
+   "name": "Shanmukhi Mudra - Malleshwaram",
+   "start": "2027-01-23 09:30:00",
+   "end": "2027-01-23 11:00:00",
+   "time": "9:30AM - 11:00AM",
+   "venue": "Isha Place Malleswaram",
+   "area": "Bengaluru",
+   "fee": "1200",
+   "url": "https://online.sadhguru.org/event-register?event=24355-shanmukhi-mudra-english-malleshwaram-23-jan-2027-24355",
+   "lang": "english"
+  },
+  {
+   "id": "1207730",
+   "name": "Bhuta Shuddhi - Malleshwaram",
+   "start": "2027-01-24 15:00:00",
+   "end": "2027-01-24 17:00:00",
+   "time": "3:00PM - 5:00PM",
+   "venue": "Isha Place Malleswaram",
+   "area": "Bengaluru",
+   "fee": "3800",
+   "url": "https://online.sadhguru.org/event-register?event=24354-bhuta-shuddhi-english-malleshwaram-24-jan-2027-24354",
    "lang": "english"
   },
   {
