@@ -1,55 +1,7 @@
 {
- "updated": "2026-12-20T02:03:28.814Z",
+ "updated": "2026-12-21T02:24:56.516Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206768",
-   "name": "Eye Care, Sadhguru Sannidhi Bengaluru - Dec 20, 2026",
-   "start": "2026-12-20 08:00:00",
-   "end": "2026-12-20 17:30:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "2000",
-   "url": "https://online.sadhguru.org/event-register?event=23668-eye-care-sadhguru-sannidhi-bengaluru-dec-20-2026-23668",
-   "lang": "english",
-   "ssb": true
-  },
-  {
-   "id": "1207002",
-   "name": "Bhuta Shuddhi - Vijayanagar",
-   "start": "2026-12-20 13:00:00",
-   "end": "2026-12-20 15:00:00",
-   "time": "1:00PM - 3:00PM",
-   "venue": "Isha Place Vijayanagar",
-   "area": "Bengaluru",
-   "fee": "3800",
-   "url": "https://online.sadhguru.org/event-register?event=23801-bhuta-shuddhi-english-vijayanagar-20-dec-2026-23801",
-   "lang": "english"
-  },
-  {
-   "id": "1206771",
-   "name": "Shanmukhi Mudra, Sadhguru Sannidhi Bengaluru - Dec 20, 2026",
-   "start": "2026-12-20 14:00:00",
-   "end": "2026-12-20 15:30:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "1500",
-   "url": "https://online.sadhguru.org/event-register?event=23671-shanmukhi-mudra-sadhguru-sannidhi-bengaluru-dec-20-2026-23671",
-   "lang": "english",
-   "ssb": true
-  },
-  {
-   "id": "1206765",
-   "name": "Bhuta Shuddhi",
-   "start": "2026-12-20 15:00:00",
-   "end": "2026-12-20 17:00:00",
-   "time": "3:00PM - 5:00PM",
-   "venue": "Isha Place Malleswaram",
-   "area": "Malleshwaram Bengaluru",
-   "fee": "3800",
-   "url": "https://online.sadhguru.org/event-register?event=23638-bhuta-shuddhi-english-malleshwaram-20-dec-2026-23638",
-   "lang": "english"
-  },
   {
    "id": "1206734",
    "name": "Hatha Yoga for Children",
@@ -84,6 +36,7 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23657-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-dec-24-27-2026-23657",
    "lang": "english",
+   "closed": true,
    "ssb": true
   },
   {
