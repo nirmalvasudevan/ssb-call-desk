@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:00:26.653Z",
+ "updated": "2026-12-23T03:28:05.764Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
   {
@@ -49,6 +49,7 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23673-surya-kriya-surya-shakti-2-days-residential-program-sadhguru-sannidhi-bengaluru-dec-26-27-2026-23673",
    "lang": "english",
+   "closed": true,
    "ssb": true
   },
   {
@@ -458,6 +459,19 @@
    "area": "Bengaluru",
    "fee": "",
    "url": "https://online.sadhguru.org/event-register?event=24414-monthly-satsang-girinagar-03-jan-2027-24414",
+   "lang": "english",
+   "free": true
+  },
+  {
+   "id": "1207819",
+   "name": "Monthly Satsang, Hebbal",
+   "start": "2027-01-03 07:30:00",
+   "end": "2027-01-03 09:45:00",
+   "time": "7:30AM - 9:45AM",
+   "venue": "Yoga Studio RT Nagar",
+   "area": "Hebbal Bengaluru",
+   "fee": "",
+   "url": "https://online.sadhguru.org/event-register?event=24402-monthly-satsang-hebbal-03-jan-2027-24402",
    "lang": "english",
    "free": true
   },
