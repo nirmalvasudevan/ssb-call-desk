@@ -1,19 +1,7 @@
 {
- "updated": "2026-12-23T03:28:05.764Z",
+ "updated": "2026-12-24T03:32:36.335Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206734",
-   "name": "Hatha Yoga for Children",
-   "start": "2026-12-23 18:30:00",
-   "end": "2026-12-27 20:30:00",
-   "time": "6:30PM - 8:30PM",
-   "venue": "Isha Place - Jayanagar",
-   "area": "Jayanagar Bengaluru",
-   "fee": "3000",
-   "url": "https://online.sadhguru.org/event-register?event=23569-hatha-yoga-for-children-jayanagar-english-23-27-dec-2026-23569",
-   "lang": "english"
-  },
   {
    "id": "1206684",
    "name": "Inner Engineering 4 days",
@@ -49,7 +37,6 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=23673-surya-kriya-surya-shakti-2-days-residential-program-sadhguru-sannidhi-bengaluru-dec-26-27-2026-23673",
    "lang": "english",
-   "closed": true,
    "ssb": true
   },
   {
@@ -764,6 +751,18 @@
    "fee": "3300",
    "url": "https://online.sadhguru.org/event-register?event=24221-surya-kriya-weekend-english-marathahalli-30-31-jan-2027-24221",
    "lang": "english"
+  },
+  {
+   "id": "1207842",
+   "name": "Shoonya Intensive Program (English), Sadhguru Sannidhi Bengaluru, Feb 11 - 14, 2027",
+   "start": "2027-02-11 10:00:00",
+   "end": "2027-02-14 18:00:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "5500",
+   "url": "https://online.sadhguru.org/event-register?event=24451-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-feb-11-14-2027-24451",
+   "lang": "english",
+   "ssb": true
   },
   {
    "id": "1207540",
