@@ -1,32 +1,7 @@
 {
- "updated": "2026-12-24T03:32:36.335Z",
+ "updated": "2026-12-25T03:15:27.745Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1206684",
-   "name": "Inner Engineering 4 days",
-   "start": "2026-12-24 06:00:00",
-   "end": "2026-12-27 18:30:00",
-   "time": "6:00AM - 6:30PM",
-   "venue": "Isha Place Malleswaram",
-   "area": "Malleshwaram Bengaluru",
-   "fee": "5000",
-   "url": "https://online.sadhguru.org/event-register?event=23543-inner-engineering-4-days-english-malleshwaram-24-27-dec-2026-23543",
-   "lang": "english"
-  },
-  {
-   "id": "1206757",
-   "name": "Shoonya Intensive Program (English), Sadhguru Sannidhi Bengaluru, Dec 24 - 27, 2026",
-   "start": "2026-12-24 10:00:00",
-   "end": "2026-12-27 18:00:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "5500",
-   "url": "https://online.sadhguru.org/event-register?event=23657-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-dec-24-27-2026-23657",
-   "lang": "english",
-   "closed": true,
-   "ssb": true
-  },
   {
    "id": "1206774",
    "name": "Surya Kriya & Surya Shakti (2 days Residential Program), Sadhguru Sannidhi Bengaluru - Dec 26 - 27, 2026",
@@ -573,6 +548,18 @@
    "lang": "english"
   },
   {
+   "id": "1207901",
+   "name": "Janani - Online (Jan 18-24), In person (Feb 5-7 2027)",
+   "start": "2027-01-18 17:00:00",
+   "end": "2027-02-07 20:00:00",
+   "time": "5:00PM - 8:00PM",
+   "venue": "Isha Place - Jayanagar",
+   "area": "Jayanagar Bengaluru",
+   "fee": "7000",
+   "url": "https://online.sadhguru.org/event-register?event=24508-isha-janani-program-english-jayanagar-18-24-jan-online-5-7-feb-2027-in-person-24508",
+   "lang": "english"
+  },
+  {
    "id": "1207214",
    "name": "Inner Engineering 4 days",
    "start": "2027-01-21 06:00:00",
@@ -645,6 +632,18 @@
    "lang": "english"
   },
   {
+   "id": "1207864",
+   "name": "Surya Kriya Weekend",
+   "start": "2027-01-23 07:00:00",
+   "end": "2027-01-24 19:30:00",
+   "time": "7:00AM - 7:30PM",
+   "venue": "Shri Ram Global School",
+   "area": "Budigere Cross Bengaluru",
+   "fee": "3300",
+   "url": "https://online.sadhguru.org/event-register?event=24457-surya-kriya-weekend-english-budigere-cross-23-24-jan-2027-24457",
+   "lang": "english"
+  },
+  {
    "id": "1207731",
    "name": "Shanmukhi Mudra - Malleshwaram",
    "start": "2027-01-23 09:30:00",
@@ -678,6 +677,18 @@
    "area": "Marathahalli Bengaluru",
    "fee": "4000",
    "url": "https://online.sadhguru.org/event-register?event=24220-yogasanas-english-marathahalli-25-29-jan-2027-24220",
+   "lang": "english"
+  },
+  {
+   "id": "1207865",
+   "name": "Surya Kriya",
+   "start": "2027-01-26 18:30:00",
+   "end": "2027-01-29 20:30:00",
+   "time": "6:30PM - 8:30PM",
+   "venue": "Isha Place Vijayanagar",
+   "area": "Vijayanagar Bengaluru",
+   "fee": "3300",
+   "url": "https://online.sadhguru.org/event-register?event=24456-surya-kriya-english-vijayanagar-26-29-jan-2027-24456",
    "lang": "english"
   },
   {
@@ -753,6 +764,30 @@
    "lang": "english"
   },
   {
+   "id": "1207866",
+   "name": "Eye Care Yoga & Shanmukhi Mudra",
+   "start": "2027-01-30 17:00:00",
+   "end": "2027-01-31 19:30:00",
+   "time": "5:00PM - 7:30PM",
+   "venue": "Isha Place Vijayanagar",
+   "area": "Vijayanagar Bengaluru",
+   "fee": "3000",
+   "url": "https://online.sadhguru.org/event-register?event=24458-eye-care-yoga-shanmukhi-mudra-english-vijayanagar-30-31-jan-2027-24458",
+   "lang": "english"
+  },
+  {
+   "id": "1207876",
+   "name": "Inner Engineering 4 days",
+   "start": "2027-02-11 06:00:00",
+   "end": "2027-02-14 18:30:00",
+   "time": "6:00AM - 6:30PM",
+   "venue": "Isha Place - Jayanagar",
+   "area": "Jayanagar Bengaluru",
+   "fee": "5000",
+   "url": "https://online.sadhguru.org/event-register?event=24463-inner-engineering-4-days-english-jayanagar-11-14-feb-2027-24463",
+   "lang": "english"
+  },
+  {
    "id": "1207842",
    "name": "Shoonya Intensive Program (English), Sadhguru Sannidhi Bengaluru, Feb 11 - 14, 2027",
    "start": "2027-02-11 10:00:00",
@@ -763,6 +798,18 @@
    "url": "https://online.sadhguru.org/event-register?event=24451-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-feb-11-14-2027-24451",
    "lang": "english",
    "ssb": true
+  },
+  {
+   "id": "1207873",
+   "name": "Inner Engineering 4 days",
+   "start": "2027-02-11 18:00:00",
+   "end": "2027-02-14 18:30:00",
+   "time": "6:00PM - 6:30PM",
+   "venue": "Shri Ram Global School",
+   "area": "Budigere Cross Bengaluru",
+   "fee": "5000",
+   "url": "https://online.sadhguru.org/event-register?event=24462-inner-engineering-4-days-english-budigere-cross-11-14-feb-2027-24462",
+   "lang": "english"
   },
   {
    "id": "1207540",
