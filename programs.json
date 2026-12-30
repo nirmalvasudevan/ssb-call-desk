@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:47:05.458Z",
+ "updated": "2026-12-30T03:36:06.909Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
   {
@@ -286,14 +286,14 @@
   },
   {
    "id": "1207780",
-   "name": "Monthly Satsang, Chikkaballapura",
+   "name": "Monthly Satsang, Sadhguru Sannidhi Bengaluru",
    "start": "2027-01-03 07:30:00",
    "end": "2027-01-03 09:45:00",
    "time": "7:30AM - 9:45AM",
    "venue": "Yoga Hall",
    "area": "Chikkaballapura",
    "fee": "",
-   "url": "https://online.sadhguru.org/event-register?event=24426-monthly-satsang-chikkaballapura-03-jan-2027-24426",
+   "url": "https://online.sadhguru.org/event-register?event=24426-monthly-satsang-sadhguru-sannidhi-bengaluru-03-jan-2027-24426",
    "lang": "english",
    "free": true
   },
@@ -343,10 +343,10 @@
    "end": "2027-01-03 09:45:00",
    "time": "7:30AM - 9:45AM",
    "venue": "Vishwas Building",
-   "area": "Tumakuru",
+   "area": "Tumkur Tumkur",
    "fee": "",
-   "url": "https://online.sadhguru.org/event-register?event=24425-monthly-satsang-tumkur-03-jan-2027-24425",
-   "lang": "english",
+   "url": "https://online.sadhguru.org/event-register?event=24425-monthly-satsang-kannada-tumkur-03-jan-2027-24425",
+   "lang": "kannada",
    "free": true
   },
   {
