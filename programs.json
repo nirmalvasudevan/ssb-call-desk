@@ -1,31 +1,7 @@
 {
- "updated": "2027-01-01T03:53:14.353Z",
+ "updated": "2027-01-02T03:34:02.215Z",
  "source": "https://isha.sadhguru.org/in/en/program-finder",
  "programs": [
-  {
-   "id": "1207446",
-   "name": "Bhuta Shuddhi, Sadhguru Sannidhi Bengaluru - Jan 1, 2027",
-   "start": "2027-01-01 07:30:00",
-   "end": "2027-01-01 09:00:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "1500",
-   "url": "https://online.sadhguru.org/event-register?event=24179-bhuta-shuddhi-sadhguru-sannidhi-bengaluru-jan-1-2027-24179",
-   "lang": "english",
-   "ssb": true
-  },
-  {
-   "id": "1207447",
-   "name": "Jala Neti, Sadhguru Sannidhi Bengaluru - Jan 1, 2027",
-   "start": "2027-01-01 09:30:00",
-   "end": "2027-01-01 10:30:00",
-   "venue": "Sadhguru Sannidhi",
-   "area": "Sadhguru Sannidhi, Bengaluru",
-   "fee": "1500",
-   "url": "https://online.sadhguru.org/event-register?event=24180-jala-neti-sadhguru-sannidhi-bengaluru-jan-1-2027-24180",
-   "lang": "english",
-   "ssb": true
-  },
   {
    "id": "1207445",
    "name": "Yogasanas Beginner (2 days Residential Program), Sadhguru Sannidhi Bengaluru, Jan 2 - 3, 2027",
@@ -488,6 +464,19 @@
    "lang": "english"
   },
   {
+   "id": "1208073",
+   "name": "Surya Kriya & Surya Shakti (2 days Residential Program), Sadhguru Sannidhi Bengaluru - Jan 9 - 10, 2027",
+   "start": "2027-01-09 07:30:00",
+   "end": "2027-01-10 18:30:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "5500",
+   "url": "https://online.sadhguru.org/event-register?event=24600-surya-kriya-surya-shakti-2-days-residential-program-sadhguru-sannidhi-bengaluru-jan-9-10-2027-24600",
+   "lang": "english",
+   "closed": true,
+   "ssb": true
+  },
+  {
    "id": "1207615",
    "name": "Yogasanas Sadhana",
    "start": "2027-01-09 14:30:00",
@@ -713,6 +702,7 @@
    "fee": "5500",
    "url": "https://online.sadhguru.org/event-register?event=24300-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-jan-28-31-2027-24300",
    "lang": "english",
+   "closed": true,
    "ssb": true
   },
   {
@@ -738,6 +728,18 @@
    "fee": "3000",
    "url": "https://online.sadhguru.org/event-register?event=24458-eye-care-yoga-shanmukhi-mudra-english-vijayanagar-30-31-jan-2027-24458",
    "lang": "english"
+  },
+  {
+   "id": "1208074",
+   "name": "Inner Engineering 7 days",
+   "start": "2027-02-10 06:00:00",
+   "end": "2027-02-16 21:15:00",
+   "time": "6:00AM - 9:15PM",
+   "venue": "Gandhi Bhavan",
+   "area": "Chikkaballapura Chikkaballapur",
+   "fee": "1800",
+   "url": "https://online.sadhguru.org/event-register?event=24595-inner-engineering-7-days-kannada-chikkaballapura-10-16-feb-2027-24595",
+   "lang": "kannada"
   },
   {
    "id": "1207876",
@@ -786,6 +788,18 @@
    "fee": "4000",
    "url": "https://online.sadhguru.org/event-register?event=24227-guru-pooja-english-kanakapura-road-12-14-feb-2027-24227",
    "lang": "english"
+  },
+  {
+   "id": "1208065",
+   "name": "Shoonya Intensive Program (English), Sadhguru Sannidhi Bengaluru, Feb 18 - 21, 2027",
+   "start": "2027-02-18 10:00:00",
+   "end": "2027-02-21 18:00:00",
+   "venue": "Sadhguru Sannidhi",
+   "area": "Sadhguru Sannidhi, Bengaluru",
+   "fee": "5500",
+   "url": "https://online.sadhguru.org/event-register?event=24596-shoonya-intensive-program-english-sadhguru-sannidhi-bengaluru-feb-18-21-2027-24596",
+   "lang": "english",
+   "ssb": true
   }
  ]
 }
